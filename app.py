@@ -119,6 +119,8 @@ with tab3:
             st.warning("Please enter marks for both Semester 1 and Semester 2")
         else:
             CGPA1 = round(SCPS / 38, 2)
+            st.info(f"Cumalative credit points of Sem 1 and 2:{CCPS1 ,CCPS2}")
+            st.info(f"Cumlative credit points of 1 and 2 semester: {SCPS}")
             st.metric(label="CGPA 1st YEAR", value=f"{CGPA1} / 10.0")
         
         
