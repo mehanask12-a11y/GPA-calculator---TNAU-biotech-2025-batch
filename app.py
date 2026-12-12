@@ -43,20 +43,20 @@ with tab1:
     CP_SECPTC = GP_SECPTC*2
 
 
-    raw_CPS =[CP_BTB101,CP_BTB102,CP_BTB103,CP_GPB111,CP_MAT101,CP_AGR101,CP_AEX101,CP_SECTAM121ENG121,CP_SECPTC]
-    CPS = [round (x,2) for x in raw_CPS]
+    raw_CPS1 =[CP_BTB101,CP_BTB102,CP_BTB103,CP_GPB111,CP_MAT101,CP_AGR101,CP_AEX101,CP_SECTAM121ENG121,CP_SECPTC]
+    CPS1 = [round (x,2) for x in raw_CPS1]
 
     # add all Credit points 
-    CCPS = sum(CPS)
+    CCPS1 = sum(CPS1)
 
     #create total Cumulative credits
     CC =float(20)
 
     #Calculate GPA
     if st.button("Calculate GPA SEM 1",type="primary"):
-        GPA = round(CCPS/CC,2)
-        st.info(f"Credit Points list: {CPS}")
-        st.info(f"Cumaltive credit point:{CCPS}")
+        GPA = round(CCPS1/CC,2)
+        st.info(f"Credit Points list: {CPS1}")
+        st.info(f"Cumaltive credit point:{CCPS1}")
         st.metric(label="GPA", value=f"{GPA} / 10.0")
      
 with tab2:
@@ -89,11 +89,11 @@ with tab2:
     CP_SECBIF121 = GP_SECBIF121*2
     CP_SECBTB122 = GP_SECBTB122*2
 
-    raw_CPS =[CP_AEX103,CP_BTB104,CP_BTB103,CP_ENS101,CP_GPB112,CP_AGM111,CP_SECBIF121,CP_SECBTB122]
-    CPS = [round (x,2) for x in raw_CPS]
+    raw_CPS2 =[CP_AEX103,CP_BTB104,CP_ENS101,CP_GPB112,CP_AGM111,CP_SECBIF121,CP_SECBTB122]
+    CPS2 = [round (x,2) for x in raw_CPS2]
 
     # add all Credit points 
-    CCPS = sum(CPS)
+    CCPS2 = sum(CPS2)
 
     #create total Cumulative credits
     CC =float(18)
@@ -101,10 +101,13 @@ with tab2:
     
     #Calculate GPA
     if st.button("Calculate GPA SEM 2",type="primary"):
-        GPA = round(CCPS/CC,2)
-        st.info(f"Credit Points list: {CPS}")
-        st.info(f"Cumaltive credit point:{CCPS}")
+        GPA = round(CCPS2/CC,2)
+        st.info(f"Credit Points list: {CPS2}")
+        st.info(f"Cumaltive credit point:{CCPS2}")
         st.metric(label="GPA", value=f"{GPA} / 10.0")
+
+with tab3: 
+    st.subheader(Overall CGPA 1st year)
 
     
    
