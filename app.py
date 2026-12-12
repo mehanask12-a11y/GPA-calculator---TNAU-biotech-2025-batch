@@ -110,7 +110,7 @@ with tab3:
     st.subheader("CGPA OF 1 YEAR")
     
     # sum of all credit points of 2 semesters
-    SCPS=round(CPS1+CCPS2,2)
+    SCPS=round(CCPS1+CCPS2,2)
 
 
     #calculate CGPA
