@@ -106,8 +106,7 @@ with tab2:
         st.info(f"Cumaltive credit point:{CCPS2}")
         st.metric(label="GPA", value=f"{GPA} / 10.0")
 
-with tab3: 
-    st.subheader(Overall_CGPA_1year)
+
 
     
    
