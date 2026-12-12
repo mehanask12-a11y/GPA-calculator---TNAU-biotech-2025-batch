@@ -110,13 +110,17 @@ with tab3:
     st.subheader("CGPA OF 1 YEAR")
     
     # sum of all credit points of 2 semesters
-    raw_SCPS= sum(CCPS1,CCPS2)
-    SCPS=[round (x,2) for x in raw_SCPS]
+    SCPS=round(CPS1+CCPS2,2)
+
 
     #calculate CGPA
     if st.button("Calculate CGPA 1 YEAR ",type="primary"):
-        CGPA1=round(SCPS/38,2)
-        st.metric(label="CGPA 1st YEAR ",CGPA1)
+        if CCPS1 == 0 or CCPS2 == 0:
+            st.warning("Please enter marks for both Semester 1 and Semester 2")
+        else:
+            CGPA1 = round(SCPS / 38, 2)
+            st.metric(label="CGPA 1st YEAR", value=f"{CGPA1} / 10.0")
+        
         
         
     
