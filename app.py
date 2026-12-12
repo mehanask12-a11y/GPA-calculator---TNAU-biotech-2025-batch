@@ -77,7 +77,7 @@ with tab2:
     GP_ENS101 = mark_ENS101/10
     GP_GPB112 = mark_GPB112/10
     GP_AGM111 = mark_AGM111/10
-    GP_SECBIF121 = mark_AEX101/10
+    GP_SECBIF121 = mark_SECBIF121/10
     GP_SECBTB122 = mark_SECBTB122/10
 
     # multiply grade point and credits and get credit point
