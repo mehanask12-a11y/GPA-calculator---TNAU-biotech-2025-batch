@@ -121,7 +121,7 @@ with tab3:
             CGPA1 = round(SCPS / 38, 2)
             st.info(f"Cumalative credit points of Sem 1 and 2:{CCPS1 ,CCPS2}")
             st.info(f"Cumlative credit points of 1 and 2 semester: {SCPS}")
-            st.info(f"cumative credit points of 1 and 2 semester:{CC1,CC2}
+            st.info(f"cumative credit points of 1 and 2 semester:{"20,18"}
             st.metric(label="CGPA 1st YEAR", value=f"{CGPA1} / 10.0")
         
         
