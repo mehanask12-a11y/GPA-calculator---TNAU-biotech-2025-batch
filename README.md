@@ -1,1 +1,1 @@
-# GPA-calculator---TNAU-biotech-2025-batch
+# GPA & CGPA -calculator---TNAU-biotech-2025-batch
