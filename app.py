@@ -50,11 +50,11 @@ with tab1:
     CCPS1 = sum(CPS1)
 
     #create total Cumulative credits
-    CC =float(20)
+    CC1 =float(20)
 
     #Calculate GPA
     if st.button("Calculate GPA SEM 1",type="primary"):
-        GPA = round(CCPS1/CC,2)
+        GPA = round(CCPS1/CC1,2)
         st.info(f"Credit Points list: {CPS1}")
         st.info(f"Cumaltive credit point:{CCPS1}")
         st.metric(label="GPA", value=f"{GPA} / 10.0")
@@ -96,12 +96,12 @@ with tab2:
     CCPS2 = sum(CPS2)
 
     #create total Cumulative credits
-    CC =float(18)
+    CC2 =float(18)
 
     
     #Calculate GPA
     if st.button("Calculate GPA SEM 2",type="primary"):
-        GPA = round(CCPS2/CC,2)
+        GPA = round(CCPS2/CC2,2)
         st.info(f"Credit Points list: {CPS2}")
         st.info(f"Cumaltive credit point:{CCPS2}")
         st.metric(label="GPA", value=f"{GPA} / 10.0")
@@ -121,6 +121,7 @@ with tab3:
             CGPA1 = round(SCPS / 38, 2)
             st.info(f"Cumalative credit points of Sem 1 and 2:{CCPS1 ,CCPS2}")
             st.info(f"Cumlative credit points of 1 and 2 semester: {SCPS}")
+            st.info(f"cumative credit points of 1 and 2 semester:{CC1,CC2}
             st.metric(label="CGPA 1st YEAR", value=f"{CGPA1} / 10.0")
         
         
