@@ -4,7 +4,7 @@ st.title("GPA Calculator - BIOtech 2025 batch")
 st.write("Enter your marks for 100 and get your CGPA")
 
 # Tabs for clean navigation
-tab1, tab2, tab3 = st.tabs(["Semester 1", "Semester 2", "Overall CGPA 1st year"])
+tab1, tab2, tab3 = st.tabs(["Semester 1", "Semester 2", "CGPA OF 1 YEAR"])
 
 with tab1:
     st.subheader("Semester 1 Marks")
@@ -105,6 +105,28 @@ with tab2:
         st.info(f"Credit Points list: {CPS2}")
         st.info(f"Cumaltive credit point:{CCPS2}")
         st.metric(label="GPA", value=f"{GPA} / 10.0")
+
+with tab3:
+    st.subheader("CGPA OF 1 YEAR")
+    
+    # sum of all credit points of 2 semesters
+    raw_SCPS= sum(CCPS1,CCPS2)
+    SCPS=[round (x,2) for x in raw_SCPS]
+
+    #calculate CGPA
+    if st.button("Calculate CGPA 1 YEAR ",type="primary"):
+        CGPA1=round(SCPS/38,2)
+        st.metric(label="CGPA 1st YEAR ",CGPA1)
+        
+        
+    
+  
+
+ 
+
+    
+
+    
 
 
 
