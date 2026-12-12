@@ -53,7 +53,7 @@ with tab1:
     CC =float(20)
 
     #Calculate GPA
-    if st.button("Calculate GPA",type="primary"):
+    if st.button("Calculate GPA SEM 1",type="primary"):
         GPA = round(CCPS/CC,2)
         st.info(f"Credit Points list: {CPS}")
         st.info(f"Cumaltive credit point:{CCPS}")
@@ -100,7 +100,7 @@ with tab2:
 
     
     #Calculate GPA
-    if st.button("Calculate GPA",type="primary"):
+    if st.button("Calculate GPA SEM 2",type="primary"):
         GPA = round(CCPS/CC,2)
         st.info(f"Credit Points list: {CPS}")
         st.info(f"Cumaltive credit point:{CCPS}")
